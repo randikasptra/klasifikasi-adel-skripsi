@@ -86,8 +86,10 @@ klasifikasi-adel-skripsi/
 │   └── dataset_skripsi.xlsx           # Dataset akademik mahasiswa
 ├── hasil_excel/
 │   ├── hasil_metrics.xlsx             # Tabel hasil evaluasi X1-X4
+│   ├── hasil_encoding.xlsx            # Data hasil label encoding dan mapping kategori
 │   ├── probabilitas_prior.xlsx        # Probabilitas prior kelulusan
 │   ├── probabilitas_likelihood_X1.xlsx # Probabilitas likelihood fitur X1
+│   ├── probabilitas_posterior_X1.xlsx # Probabilitas posterior data testing X1
 │   ├── contoh_posterior.xlsx          # Contoh posterior 1 data uji
 │   ├── X1_pengaruh.xlsx               # Analisis pengaruh fitur X1
 │   ├── X2_pengaruh.xlsx               # Analisis pengaruh fitur X2
@@ -98,6 +100,7 @@ klasifikasi-adel-skripsi/
 ├── cf_ke_3.png                        # Confusion matrix X3
 ├── cf_ke_4.png                        # Confusion matrix X4
 ├── cf_gabungan.png                    # Gabungan confusion matrix X1-X4
+├── encoding.png                       # Preview hasil label encoding
 ├── distribusi.png                     # Visualisasi perbandingan metrik
 └── variabel.png                       # Visualisasi distribusi variabel
 ```
@@ -212,6 +215,7 @@ Fitur yang digunakan:
 ## Catatan Teknis
 
 - **Preprocessing**: Data dibersihkan dan dinormalisasi sebelum perhitungan probabilitas.
+- **Encoding**: Label encoding disediakan untuk kebutuhan laporan pada `hasil_excel/hasil_encoding.xlsx` dan `encoding.png`.
 - **Metode Validasi**: Prior dan probabilitas kondisional Naive Bayes mengikuti Excel acuan, yaitu dihitung dari total data bersih.
 - **Catatan Rumus Excel**: Fitur `CUTI` mengikuti formula sel pada Excel acuan yang memakai koreksi `+1`, sehingga contoh posterior `NO = 1177` sinkron dengan workbook.
 - **Evaluasi**: Confusion matrix dan metrik dihitung pada data `TESTING` menggunakan label positif `TEPAT`.
