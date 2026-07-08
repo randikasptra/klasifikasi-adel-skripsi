@@ -101,6 +101,8 @@ klasifikasi-adel-skripsi/
 ├── cf_ke_4.png                        # Confusion matrix X4
 ├── cf_gabungan.png                    # Gabungan confusion matrix X1-X4
 ├── encoding.png                       # Preview hasil label encoding
+├── distribusi_target.png              # Grafik distribusi target kelulusan
+├── distribusi_variabel.png            # Grafik distribusi variabel berdasarkan kelulusan
 ├── distribusi.png                     # Visualisasi perbandingan metrik
 └── variabel.png                       # Visualisasi distribusi variabel
 ```
